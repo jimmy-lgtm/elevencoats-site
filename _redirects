@@ -1,5 +1,12 @@
 # Eleven Coats Painting — Netlify _redirects
 
+# WE-022: short referral links -> GHL booking widget (302). Slugs are generated lowercase.
+# Bare /r and /refer first; Netlify normalizes trailing slashes, so /r/ and /r match the same rule.
+/r             https://api.leadconnectorhq.com/widget/bookings/elevencoats  302
+/refer         https://api.leadconnectorhq.com/widget/bookings/elevencoats  302
+/r/:agent      https://api.leadconnectorhq.com/widget/bookings/elevencoats?link_src=realtor-referral&utm_source=realtor-referral&utm_medium=partner&ref_agent=:agent  302
+/refer/:client https://api.leadconnectorhq.com/widget/bookings/elevencoats?link_src=client-referral&utm_source=client-referral&utm_medium=referral&ref_client=:client  302
+
 # WE-012: never serve function source as a static file
 /netlify/*  /404.html  404!
 
