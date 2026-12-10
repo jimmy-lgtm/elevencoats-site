@@ -7,3 +7,8 @@
   X-Robots-Tag: noindex
 /refer/*
   X-Robots-Tag: noindex
+# WE-023: neutral referral codes
+/f
+  X-Robots-Tag: noindex
+/f/*
+  X-Robots-Tag: noindex
