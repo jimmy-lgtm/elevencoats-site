@@ -1,0 +1,14 @@
+# WE-022: keep short referral links out of search (applies to the 302 responses too)
+/r
+  X-Robots-Tag: noindex
+/r/*
+  X-Robots-Tag: noindex
+/refer
+  X-Robots-Tag: noindex
+/refer/*
+  X-Robots-Tag: noindex
+# WE-023: neutral referral codes
+/f
+  X-Robots-Tag: noindex
+/f/*
+  X-Robots-Tag: noindex
