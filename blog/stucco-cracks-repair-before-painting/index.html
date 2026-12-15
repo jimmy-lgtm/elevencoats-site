@@ -154,16 +154,23 @@
     .footer-bottom-links a { color: var(--muted); transition: color 0.2s; }
     .footer-bottom-links a:hover { color: var(--orange); }
   </style>
-<!-- Google tag (gtag.js): Google Ads AW-10855930192 + GA4 G-SL8F1V0E9D -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-SL8F1V0E9D"></script>
+<!-- Google tag (gtag.js): Google Ads AW-10855930192 + GA4 G-SL8F1V0E9D. WE-021: loads only on the production hosts; previews, localhost and other hosts load nothing and send nothing. -->
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
+  window.EC_TRACK = /^(www\.)?elevencoatspainting\.com$/.test(location.hostname);
+  if (window.EC_TRACK) {
+    var ecg = document.createElement('script'); ecg.async = true;
+    ecg.src = 'https://www.googletagmanager.com/gtag/js?id=G-SL8F1V0E9D';
+    document.head.appendChild(ecg);
+  }
   gtag('js', new Date());
   gtag('config', 'AW-10855930192');
   gtag('config', 'G-SL8F1V0E9D');
 </script>
 <style>/* WE-005: logo matches homepage (.brand from design.css) */a.brand{display:block;width:213px;flex-shrink:0}a.brand img{display:block;width:100%;height:auto}.footer-logo a.brand{width:185px}@media(max-width:900px){a.brand{width:188px}}@media(max-width:600px){a.brand,.footer-logo a.brand{width:169px}}@media(max-width:359px){a.brand{width:153px}}</style>
+<script src="/assets/js/lead-config.js?v=we013" defer></script>
+<script src="/assets/js/lead-source.js?v=we013w016" defer></script>
 </head>
 <body>
 
@@ -172,17 +179,17 @@
     <div class="nav-inner">
       <a class="brand" href="/" aria-label="Eleven Coats Painting home"><img src="/assets/homepage-20261021/logo-horizontal-dark.png" width="1024" height="302" alt="Eleven Coats Painting"></a>
       <nav class="nav-links">
-<a href="/services">Services</a>
-<a href="/commercial">Commercial</a>
-<a href="/pricing">Pricing</a>
-<a href="/projects">Projects</a>
-<a href="/blog">Blog</a>
-<a href="/about">About</a>
-<a href="/contact">Contact</a>
+<a href="/services/">Services</a>
+<a href="/commercial/">Commercial</a>
+<a href="/pricing/">Pricing</a>
+<a href="/projects/">Projects</a>
+<a href="/blog/">Blog</a>
+<a href="/about/">About</a>
+<a href="/contact/">Contact</a>
 </nav>
       <div class="nav-right">
         <span class="nav-phone">📞 (602) 888-1281</span>
-        <a href="/contact" class="btn-primary">Get a Quote</a>
+        <a href="/contact/" class="btn-primary">Get a Quote</a>
       </div>
     </div>
   </div>
@@ -192,7 +199,7 @@
   <article>
     <section class="article-hero">
       <div class="article-container">
-        <div class="breadcrumb"><a href="/">Home</a> &nbsp;/&nbsp; <a href="/blog">Blog</a> &nbsp;/&nbsp; Technical</div>
+        <div class="breadcrumb"><a href="/">Home</a> &nbsp;/&nbsp; <a href="/blog/">Blog</a> &nbsp;/&nbsp; Technical</div>
         <div class="article-label">Technical</div>
         <h1>Why Your Stucco is Cracking — and What Needs to Happen Before You Paint</h1>
         <div class="article-meta">TECHNICAL &nbsp;·&nbsp; 7 MIN READ</div>
@@ -253,7 +260,7 @@
 
 <h2>How Much Stucco Repair Adds to a Repaint</h2>
 
-<p>On a typical Phoenix home, stucco repair during a repaint runs $200 to $2,000 depending on scope. That's a wide range because the scope varies wildly. A house with a dozen hairline cracks is $200. A house with 80+ moderate cracks and a few structural ones is $1,500 to $2,000.</p>
+<p>On a typical Phoenix home, stucco repair during a repaint typically runs $200–$2,000 depending on scope. That's a wide range because the scope varies wildly. A house with a dozen hairline cracks is $200. A house with 80+ moderate cracks and a few structural ones is $1,500 to $2,000.</p>
 
 <p>We quote stucco repair as a separate line item so you can see exactly what it costs and what it covers. We don't bundle it into the paint number and hope you don't ask.</p>
 
@@ -279,7 +286,7 @@
 
 <p>If a quote doesn't have any of that and just says "paint exterior," assume stucco repair isn't happening.</p>
 
-<p><strong>Worried about cracks on your home?</strong> We'll walk it with you, classify every crack, and tell you exactly what needs to happen before paint. No pressure. Call <a href="tel:6028881281">(602) 888-1281</a> or <a href="/contact">request a walkthrough</a>.</p>
+<p><strong>Worried about cracks on your home?</strong> We'll walk it with you, classify every crack, and tell you exactly what needs to happen before paint. No pressure. Call <a href="tel:6028881281">(602) 888-1281</a> or <a href="/contact/">request a walkthrough</a>.</p>
       </div>
     </section>
   </article>
@@ -288,7 +295,7 @@
     <div class="container">
       <h2><span style="color:var(--white)">READY TO STOP</span> <span style="color:var(--orange)">READING?</span></h2>
       <p>We'll walk your project, give you a written quote, and answer every question — in person, without a sales pitch.</p>
-      <a href="/contact" class="btn-large">Get a Free Estimate</a>
+      <a href="/contact/" class="btn-large">Get a Free Estimate</a>
       &nbsp;&nbsp;
       <a href="tel:6028881281" class="btn-large" style="background: transparent; border: 1px solid rgba(245,244,240,0.2); color: var(--white);">(602) 888-1281</a>
     </div>
@@ -302,17 +309,17 @@
         <div class="footer-logo"><a class="brand" href="/"><img src="/assets/homepage-20261021/logo-horizontal-dark.png" width="1024" height="302" alt="Eleven Coats Painting" loading="lazy"></a>
         </div>
         <p class="footer-tagline">The right people. Whatever it takes. Serving Scottsdale, Phoenix, and the greater Valley. Founded in 2019.</p>
-        <div class="footer-badge">9-Year Labor &amp; Material Warranty</div>
+        <div class="footer-badge">9-Year Exterior Warranty</div>
       </div>
       <div class="footer-col">
         <h4>Services</h4>
         <ul>
-          <li><a href="/exterior-painting">Exterior Painting</a></li>
-          <li><a href="/interior-painting">Interior Painting</a></li>
-          <li><a href="/cabinet-refinishing">Cabinet Refinishing</a></li>
+          <li><a href="/exterior-painting/">Exterior Painting</a></li>
+          <li><a href="/interior-painting/">Interior Painting</a></li>
+          <li><a href="/cabinet-refinishing/">Cabinet Refinishing</a></li>
 <li><a href="/scottsdale-cabinet-painting/">Cabinet Painting in Scottsdale</a></li>
-          <li><a href="/commercial">Commercial Painting</a></li>
-          <li><a href="/pricing">Pricing Guide</a></li>
+          <li><a href="/commercial/">Commercial Painting</a></li>
+          <li><a href="/pricing/">Pricing Guide</a></li>
         </ul>
       </div>
       <div class="footer-col">
@@ -352,8 +359,8 @@
     <div class="footer-bottom">
       <span>© 2026 Eleven Coats Painting. All rights reserved. Arizona ROC #360099.</span>
       <div class="footer-bottom-links">
-        <a href="/privacy-policy">Privacy Policy</a>
-        <a href="/sms-terms">SMS Terms</a>
+        <a href="/privacy-policy/">Privacy Policy</a>
+        <a href="/sms-terms/">SMS Terms</a>
       </div>
     </div>
   </div>

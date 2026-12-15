@@ -28,7 +28,7 @@
       "name": "How much does it cost to paint the exterior of a house in Phoenix?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Exterior painting in Phoenix is priced by home size. A small home runs $3,500 to $5,500, a medium home runs $5,500 to $9,000, and a large home runs $9,000 to $18,000 or more. Factors that move the price include number of stories, stucco condition, amount of wood trim and fascia, number of colors, and any block wall included. Eleven Coats has a $2,500 minimum project size."
+        "text": "Exterior painting in Phoenix is priced by living square footage. Up to 2,500 sq ft runs $3,500 to $5,500; 2,500 to 4,250 sq ft runs $5,000 to $7,000; 4,250 to 6,250 sq ft runs $7,000 to $12,000; 6,250 to 8,750 sq ft runs $12,000 to $20,000; and estate homes of 8,750+ sq ft typically run $25,000 to $50,000+, quoted individually. Factors that move the price: stories, stucco repair, wood trim and fascia, site walls, number of colors, lot size and outbuildings. Eleven Coats has a $2,500 minimum project size."
       }
     },
     {
@@ -36,7 +36,7 @@
       "name": "How much does interior painting cost?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Interior jobs are priced by scope. A small home runs $4,500 to $6,500, a medium home runs $6,500 to $9,500, and a large home runs $9,500 to $16,000 or more. Factors that change the price include ceiling height, number of colors, condition of walls, amount of trim and doors, and whether furniture needs to be moved. Eleven Coats has a $2,500 minimum project size because we focus on full-home interiors, not single rooms or touch-ups."
+        "text": "Interior jobs are priced by scope, not square footage. A few rooms run from our $2,500 minimum to $4,500; a whole home up to 2,500 sq ft runs $4,000 to $6,500; a whole home of 2,500 to 4,250 sq ft runs $6,500 to $10,000; larger homes are quoted individually. Interior doors, sprayed over a bonding primer, are $150 per door on a doors-only job or $60 to $80 per door as part of a larger project. Factors that change the price include ceiling height, number of colors, condition of walls, amount of trim and doors, and whether furniture needs to be moved. Eleven Coats has a $2,500 minimum project size."
       }
     },
     {
@@ -44,7 +44,7 @@
       "name": "Do you give free estimates?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. Every estimate is free, in-person, and without obligation. We walk the job, take measurements, discuss your goals, and give you a written quote, usually within 24 hours of the walkthrough. We don't do ballpark estimates over the phone."
+        "text": "Yes. Every estimate is free, in-person, and without obligation. We walk the job, take measurements, discuss your goals, and give you a written quote during the visit. We schedule the walkthrough within 48 hours. We don't do ballpark estimates over the phone."
       }
     },
     {
@@ -52,7 +52,7 @@
       "name": "Why are your prices different from other companies I've called?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We don't low-ball to get the job and add on later — our quotes are comprehensive. We use commercial-grade paints like Pittsburgh Permanizer, Acrishield Max, and Sherwin-Williams Emerald, not builder-grade products. And our prep work is extensive — sanding, filling, priming, and caulking before a single finish coat goes on. Most callbacks and paint failures come from poor prep, not poor paint."
+        "text": "We don't low-ball to get the job and add on later — our quotes are comprehensive. We use premium-grade paints like Pittsburgh Permanizer, Acrishield Max, and Sherwin-Williams Emerald, not builder-grade products. And our prep work is extensive — sanding, filling, priming, and caulking before a single finish coat goes on. Most callbacks and paint failures come from poor prep, not poor paint."
       }
     },
     {
@@ -113,10 +113,10 @@
     },
     {
       "@type": "Question",
-      "name": "What does your 9-year warranty cover?",
+      "name": "What does your 9-year exterior warranty cover, and what about cabinets?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Our warranty covers labor and materials for 9 years from the completion date. If the paint peels, cracks, blisters, or fails due to application or material defects, we come back and fix it at no charge. The warranty does not cover damage caused by impact, water intrusion from structural issues, or normal fading from UV exposure over time."
+        "text": "Exterior painting carries a 9-year warranty covering labor and materials from the completion date. Cabinet work carries a 2-year warranty. If the paint peels, cracks, blisters, or fails due to application or material defects within the warranty period, we come back and fix it at no charge. The warranty does not cover damage caused by impact, water intrusion from structural issues, or normal fading from UV exposure over time."
       }
     },
     {
@@ -320,16 +320,23 @@
       .footer-inner { grid-template-columns: 1fr; }
     }
   </style>
-<!-- Google tag (gtag.js): Google Ads AW-10855930192 + GA4 G-SL8F1V0E9D -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-SL8F1V0E9D"></script>
+<!-- Google tag (gtag.js): Google Ads AW-10855930192 + GA4 G-SL8F1V0E9D. WE-021: loads only on the production hosts; previews, localhost and other hosts load nothing and send nothing. -->
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
+  window.EC_TRACK = /^(www\.)?elevencoatspainting\.com$/.test(location.hostname);
+  if (window.EC_TRACK) {
+    var ecg = document.createElement('script'); ecg.async = true;
+    ecg.src = 'https://www.googletagmanager.com/gtag/js?id=G-SL8F1V0E9D';
+    document.head.appendChild(ecg);
+  }
   gtag('js', new Date());
   gtag('config', 'AW-10855930192');
   gtag('config', 'G-SL8F1V0E9D');
 </script>
 <style>/* WE-005: logo matches homepage (.brand from design.css) */a.brand{display:block;width:213px;flex-shrink:0}a.brand img{display:block;width:100%;height:auto}.footer-logo a.brand{width:185px}@media(max-width:900px){a.brand{width:188px}}@media(max-width:600px){a.brand,.footer-logo a.brand{width:169px}}@media(max-width:359px){a.brand{width:153px}}</style>
+<script src="/assets/js/lead-config.js?v=we013" defer></script>
+<script src="/assets/js/lead-source.js?v=we013w016" defer></script>
 </head>
 <body>
 
@@ -338,17 +345,17 @@
     <div class="nav-inner">
       <a class="brand" href="/" aria-label="Eleven Coats Painting home"><img src="/assets/homepage-20261021/logo-horizontal-dark.png" width="1024" height="302" alt="Eleven Coats Painting"></a>
       <nav class="nav-links">
-<a href="/services">Services</a>
-<a href="/commercial">Commercial</a>
-<a href="/pricing">Pricing</a>
-<a href="/projects">Projects</a>
-<a href="/blog">Blog</a>
-<a href="/about">About</a>
-<a href="/contact">Contact</a>
+<a href="/services/">Services</a>
+<a href="/commercial/">Commercial</a>
+<a href="/pricing/">Pricing</a>
+<a href="/projects/">Projects</a>
+<a href="/blog/">Blog</a>
+<a href="/about/">About</a>
+<a href="/contact/">Contact</a>
 </nav>
       <div class="nav-right">
         <span class="nav-phone">📞 (602) 888-1281</span>
-        <a href="/contact" class="btn-primary">Get a Quote</a>
+        <a href="/contact/" class="btn-primary">Get a Quote</a>
       </div>
     </div>
   </div>
@@ -374,28 +381,28 @@
         <details class="faq-item">
           <summary class="faq-question">How much does it cost to paint the exterior of a house in Phoenix?</summary>
           <div class="faq-answer">
-            <p>Exterior painting in Phoenix is priced by home size. A small home runs <strong>$3,500–$5,500</strong>, a medium home runs <strong>$5,500–$9,000</strong>, and a large home runs <strong>$9,000–$18,000+</strong>. Factors that move the price: number of stories, stucco condition, amount of wood trim and fascia, number of colors, and any block wall included. We have a <strong>$2,500 minimum project size</strong>. Check our <a href="/pricing" style="color: var(--orange);">Pricing Guide</a> for the full breakdown.</p>
+            <p>Exterior painting in Phoenix is priced by living square footage. Up to 2,500 sq ft runs <strong>$3,500–$5,500</strong>; 2,500–4,250 sq ft runs <strong>$5,000–$7,000</strong>; 4,250–6,250 sq ft runs <strong>$7,000–$12,000</strong>; 6,250–8,750 sq ft runs <strong>$12,000–$20,000</strong>; and estate homes of 8,750+ sq ft typically run <strong>$25,000–$50,000+</strong>, quoted individually. Factors that move the price: stories, stucco repair, wood trim and fascia, site walls, number of colors, lot size and outbuildings. We have a <strong>$2,500 minimum project size</strong>. Check our <a href="/pricing/" style="color: var(--orange);">Pricing Guide</a> for the full breakdown.</p>
           </div>
         </details>
 
         <details class="faq-item">
           <summary class="faq-question">How much does interior painting cost?</summary>
           <div class="faq-answer">
-            <p>Interior jobs are priced by scope. A small home runs <strong>$4,500–$6,500</strong>, a medium home runs <strong>$6,500–$9,500</strong>, and a large home runs <strong>$9,500–$16,000+</strong>. Factors that change the price: ceiling height, number of colors, condition of walls, amount of trim and doors, and whether furniture needs to be moved. We have a <strong>$2,500 minimum project size</strong> because we focus on full-home interiors, not single rooms or touch-ups.</p>
+            <p>Interior jobs are priced by scope, not square footage. A few rooms run from our <strong>$2,500 minimum to $4,500</strong>; a whole home up to 2,500 sq ft runs <strong>$4,000–$6,500</strong>; a whole home of 2,500–4,250 sq ft runs <strong>$6,500–$10,000</strong>; larger homes are quoted individually. Interior doors, sprayed over a bonding primer, are <strong>$150 per door</strong> on a doors-only job or <strong>$60–$80 per door</strong> as part of a larger project. Factors that change the price: ceiling height, number of colors, condition of walls, amount of trim and doors, and whether furniture needs to be moved. We have a <strong>$2,500 minimum project size</strong>.</p>
           </div>
         </details>
 
         <details class="faq-item">
           <summary class="faq-question">Do you give free estimates?</summary>
           <div class="faq-answer">
-            <p>Yes. Every estimate is free, in-person, and without obligation. We walk the job, take measurements, discuss your goals, and give you a written quote — usually within 24 hours of the walkthrough. We don't do ballpark estimates over the phone because we've seen too many jobs where a "phone quote" turns into a surprise at the end.</p>
+            <p>Yes. Every estimate is free, in-person, and without obligation. We walk the job, take measurements, discuss your goals, and give you a written quote during the visit. We schedule the walkthrough within 48 hours. We don't do ballpark estimates over the phone because we've seen too many jobs where a "phone quote" turns into a surprise at the end.</p>
           </div>
         </details>
 
         <details class="faq-item">
           <summary class="faq-question">Why are your prices different from other companies I've called?</summary>
           <div class="faq-answer">
-            <p>A few reasons. First, we don't low-ball to get the job and add on later — our quotes are comprehensive. Second, we use commercial-grade paints (Pittsburgh Paints Permanizer and Acrishield Max, or Sherwin-Williams Emerald on request), not builder-grade products. Third, our prep work is extensive. <strong>Most callbacks and paint failures come from poor prep, not poor paint.</strong> We sand, fill, prime, and caulk before a single finish coat goes on. You can find someone cheaper. You'll find us more honest about why.</p>
+            <p>A few reasons. First, we don't low-ball to get the job and add on later — our quotes are comprehensive. Second, we use premium-grade paints (Pittsburgh Paints Permanizer and Acrishield Max, or Sherwin-Williams Emerald on request), not builder-grade products. Third, our prep work is extensive. <strong>Most callbacks and paint failures come from poor prep, not poor paint.</strong> We sand, fill, prime, and caulk before a single finish coat goes on. You can find someone cheaper. You'll find us more honest about why.</p>
           </div>
         </details>
 
@@ -476,9 +483,9 @@
       <div class="faq-list">
 
         <details class="faq-item">
-          <summary class="faq-question">What does your 9-year warranty cover?</summary>
+          <summary class="faq-question">What does your 9-year exterior warranty cover, and what about cabinets?</summary>
           <div class="faq-answer">
-            <p>Our warranty covers <strong>labor and materials</strong> for 9 years from the completion date. If the paint peels, cracks, blisters, or fails due to application or material defects, we come back and fix it at no charge. The warranty does not cover damage caused by impact, water intrusion from structural issues, or normal fading from UV exposure over time. It's a real warranty — we've honored it, and we intend to keep doing so.</p>
+            <p>Exterior painting carries a 9-year warranty covering <strong>labor and materials</strong> from the completion date. Cabinet work carries a <strong>2-year warranty</strong>. If the paint peels, cracks, blisters, or fails due to application or material defects within the warranty period, we come back and fix it at no charge. The warranty does not cover damage caused by impact, water intrusion from structural issues, or normal fading from UV exposure over time. It's a real warranty — we've honored it, and we intend to keep doing so.</p>
           </div>
         </details>
 
@@ -504,7 +511,7 @@
     <div class="container">
       <h2><span style="color:var(--white)">STILL HAVE</span> <span style="color:var(--orange)">QUESTIONS?</span></h2>
       <p>Call us or request an estimate. We'll walk your property, answer everything, and give you a written quote — no pressure, no games.</p>
-      <a href="/contact" class="btn-large">Get a Free Estimate</a>
+      <a href="/contact/" class="btn-large">Get a Free Estimate</a>
       &nbsp;&nbsp;
       <a href="tel:6028881281" class="btn-large" style="background: transparent; border: 1px solid rgba(245,244,240,0.2); color: var(--white);">(602) 888-1281</a>
     </div>
@@ -518,17 +525,17 @@
         <div class="footer-logo"><a class="brand" href="/"><img src="/assets/homepage-20261021/logo-horizontal-dark.png" width="1024" height="302" alt="Eleven Coats Painting" loading="lazy"></a>
         </div>
         <p class="footer-tagline">The right people. Whatever it takes. Serving Scottsdale, Phoenix, and the greater Valley. Founded in 2019.</p>
-        <div class="footer-badge">9-Year Labor &amp; Material Warranty</div>
+        <div class="footer-badge">9-Year Exterior Warranty</div>
       </div>
       <div class="footer-col">
         <h4>Services</h4>
         <ul>
-          <li><a href="/exterior-painting">Exterior Painting</a></li>
-          <li><a href="/interior-painting">Interior Painting</a></li>
-          <li><a href="/cabinet-refinishing">Cabinet Refinishing</a></li>
+          <li><a href="/exterior-painting/">Exterior Painting</a></li>
+          <li><a href="/interior-painting/">Interior Painting</a></li>
+          <li><a href="/cabinet-refinishing/">Cabinet Refinishing</a></li>
 <li><a href="/scottsdale-cabinet-painting/">Cabinet Painting in Scottsdale</a></li>
-          <li><a href="/commercial">Commercial Painting</a></li>
-          <li><a href="/pricing">Pricing Guide</a></li>
+          <li><a href="/commercial/">Commercial Painting</a></li>
+          <li><a href="/pricing/">Pricing Guide</a></li>
         </ul>
       </div>
       <div class="footer-col">
@@ -568,8 +575,8 @@
     <div class="footer-bottom">
       <span>© 2026 Eleven Coats Painting. All rights reserved. Arizona ROC #360099.</span>
       <div class="footer-bottom-links">
-        <a href="/privacy-policy">Privacy Policy</a>
-        <a href="/sms-terms">SMS Terms</a>
+        <a href="/privacy-policy/">Privacy Policy</a>
+        <a href="/sms-terms/">SMS Terms</a>
       </div>
     </div>
   </div>

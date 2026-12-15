@@ -154,16 +154,23 @@
     .footer-bottom-links a { color: var(--muted); transition: color 0.2s; }
     .footer-bottom-links a:hover { color: var(--orange); }
   </style>
-<!-- Google tag (gtag.js): Google Ads AW-10855930192 + GA4 G-SL8F1V0E9D -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-SL8F1V0E9D"></script>
+<!-- Google tag (gtag.js): Google Ads AW-10855930192 + GA4 G-SL8F1V0E9D. WE-021: loads only on the production hosts; previews, localhost and other hosts load nothing and send nothing. -->
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
+  window.EC_TRACK = /^(www\.)?elevencoatspainting\.com$/.test(location.hostname);
+  if (window.EC_TRACK) {
+    var ecg = document.createElement('script'); ecg.async = true;
+    ecg.src = 'https://www.googletagmanager.com/gtag/js?id=G-SL8F1V0E9D';
+    document.head.appendChild(ecg);
+  }
   gtag('js', new Date());
   gtag('config', 'AW-10855930192');
   gtag('config', 'G-SL8F1V0E9D');
 </script>
 <style>/* WE-005: logo matches homepage (.brand from design.css) */a.brand{display:block;width:213px;flex-shrink:0}a.brand img{display:block;width:100%;height:auto}.footer-logo a.brand{width:185px}@media(max-width:900px){a.brand{width:188px}}@media(max-width:600px){a.brand,.footer-logo a.brand{width:169px}}@media(max-width:359px){a.brand{width:153px}}</style>
+<script src="/assets/js/lead-config.js?v=we013" defer></script>
+<script src="/assets/js/lead-source.js?v=we013w016" defer></script>
 </head>
 <body>
 
@@ -172,17 +179,17 @@
     <div class="nav-inner">
       <a class="brand" href="/" aria-label="Eleven Coats Painting home"><img src="/assets/homepage-20261021/logo-horizontal-dark.png" width="1024" height="302" alt="Eleven Coats Painting"></a>
       <nav class="nav-links">
-<a href="/services">Services</a>
-<a href="/commercial">Commercial</a>
-<a href="/pricing">Pricing</a>
-<a href="/projects">Projects</a>
-<a href="/blog">Blog</a>
-<a href="/about">About</a>
-<a href="/contact">Contact</a>
+<a href="/services/">Services</a>
+<a href="/commercial/">Commercial</a>
+<a href="/pricing/">Pricing</a>
+<a href="/projects/">Projects</a>
+<a href="/blog/">Blog</a>
+<a href="/about/">About</a>
+<a href="/contact/">Contact</a>
 </nav>
       <div class="nav-right">
         <span class="nav-phone">📞 (602) 888-1281</span>
-        <a href="/contact" class="btn-primary">Get a Quote</a>
+        <a href="/contact/" class="btn-primary">Get a Quote</a>
       </div>
     </div>
   </div>
@@ -192,7 +199,7 @@
   <article>
     <section class="article-hero">
       <div class="article-container">
-        <div class="breadcrumb"><a href="/">Home</a> &nbsp;/&nbsp; <a href="/blog">Blog</a> &nbsp;/&nbsp; Pricing Guide</div>
+        <div class="breadcrumb"><a href="/">Home</a> &nbsp;/&nbsp; <a href="/blog/">Blog</a> &nbsp;/&nbsp; Pricing Guide</div>
         <div class="article-label">Pricing Guide</div>
         <h1>How Much Does It Actually Cost to Paint a House in Phoenix? (2026)</h1>
         <div class="article-meta">PRICING GUIDE &nbsp;·&nbsp; 8 MIN READ</div>
@@ -211,33 +218,37 @@
 
 <h2>Exterior Painting — Phoenix Metro</h2>
 
-<p>Exterior pricing is driven by three things: square footage of painted surface, stucco condition, and how many colors you want. The square footage that matters is <em>surface area</em>, not home square footage. A 2,000 sq ft single-story with a steep pitched roof can have more exterior surface than a 2,800 sq ft two-story.</p>
+<p>Exterior pricing starts with your home's living square footage. From there, the price moves with stories, stucco repair, wood trim and fascia, site walls, number of colors, lot size and outbuildings. Square footage is a guide, not the whole story: a 2,000 sq ft single-story with a lot of trim and site walls can take more work than a plain 2,800 sq ft two-story.</p>
 
-<p>Here's how we price exterior jobs in three tiers:</p>
+<p>Here's how we price exterior jobs by living square footage:</p>
 
 <ul>
-  <li><strong>Small exterior (single-story, under 2,000 sq ft):</strong> $3,500 – $5,500</li>
-  <li><strong>Medium exterior (2,000–3,200 sq ft, single or two-story):</strong> $5,500 – $9,000</li>
-  <li><strong>Large exterior (3,200+ sq ft, two-story, or heavy trim/detail):</strong> $9,000 – $18,000+</li>
+  <li><strong>Up to 2,500 sq ft:</strong> $3,500 – $5,500</li>
+  <li><strong>2,500 – 4,250 sq ft:</strong> $5,000 – $7,000</li>
+  <li><strong>4,250 – 6,250 sq ft:</strong> $7,000 – $12,000</li>
+  <li><strong>6,250 – 8,750 sq ft:</strong> $12,000 – $20,000</li>
+  <li><strong>Estate homes, 8,750+ sq ft:</strong> typically $25,000 – $50,000+, quoted individually</li>
 </ul>
 
 <p>Those numbers assume stucco in decent shape, normal 2–3 color scheme, and a Sherwin-Williams or Pittsburgh Paints product. Here's what moves you up:</p>
 
 <ul>
   <li>More than 3 colors. Every additional color adds labor — separate cutting, separate rolling, more masking. If you go from 3 colors to 6 colors, expect 20–30% more.</li>
-  <li>Heavy stucco repair. Cracks over 1/8" wide, delamination, water damage. Repair runs $200–$800 per area depending on scope.</li>
+  <li>Heavy stucco repair. Cracks over 1/8" wide, delamination, water damage. Repair typically runs $200–$2,000 depending on scope.</li>
   <li>Wood fascia or eaves with rot. Replace-and-prime runs $12–$25 per linear foot.</li>
   <li>Wrought iron that hasn't been touched in a decade. Power-wash, wire-brush, rust-convert, prime, and paint adds $600–$2,500.</li>
 </ul>
 
 <h2>Interior Painting — Phoenix Metro</h2>
 
-<p>Interior is quoted by room count, ceiling height, and what you're actually painting. A full interior repaint (walls, ceilings, trim, doors) is a different job from "just the walls."</p>
+<p>Interior is quoted by scope, not square footage: which rooms, ceiling height, and what you're actually painting. A full interior repaint (walls, ceilings, trim, doors) is a different job from "just the walls."</p>
 
 <ul>
-  <li><strong>Small interior (1–2 rooms or a condo, walls only):</strong> $4,500 – $6,500</li>
-  <li><strong>Medium interior (3–5 rooms, walls + trim, or a small home top to bottom):</strong> $6,500 – $9,500</li>
-  <li><strong>Large interior (whole 2,500–3,500 sq ft home, walls/ceilings/trim/doors):</strong> $9,500 – $16,000+</li>
+  <li><strong>A few rooms:</strong> from the $2,500 minimum to $4,500</li>
+  <li><strong>Whole home, up to 2,500 sq ft:</strong> $4,000 – $6,500</li>
+  <li><strong>Whole home, 2,500 – 4,250 sq ft:</strong> $6,500 – $10,000</li>
+  <li><strong>Larger homes:</strong> quoted individually</li>
+  <li><strong>Interior doors (sprayed, bonding primer):</strong> $150 per door for a doors-only job, or $60 – $80 per door as part of a larger project</li>
 </ul>
 
 <p>Ceilings are the sneaky one. Adding ceilings to a full-wall job isn't 10% more. It's usually 30–50% more, because ceilings are slow and hard. 10-foot walls cost more than 8-foot walls. Vaulted ceilings cost more than flat ones. If your home has a lot of 20-foot entryways, expect scaffolding charges.</p>
@@ -247,12 +258,11 @@
 <p>Cabinet refinishing is its own category. It's closer to fine furniture work than wall painting — different crew, different materials, different pricing logic.</p>
 
 <ul>
-  <li><strong>Small (under 15 doors/drawers):</strong> $3,000 – $5,500</li>
-  <li><strong>Medium (15–25 doors/drawers):</strong> $4,500 – $8,500</li>
-  <li><strong>Large (25+ doors/drawers, or two-tone island):</strong> $6,500 – $11,000</li>
+  <li><strong>Standard kitchen:</strong> $3,000 – $5,500</li>
+  <li><strong>Large kitchen, island or two-tone:</strong> $5,500 – $8,500</li>
 </ul>
 
-<p>There's a longer article on cabinet pricing <a href="/blog/cabinet-painting-vs-replacement">here</a>. Short version: if your boxes are solid, refinishing is a fraction of replacement.</p>
+<p>There's a longer article on cabinet pricing <a href="/blog/cabinet-painting-vs-replacement/">here</a>. Short version: if your boxes are solid, refinishing is a fraction of replacement.</p>
 
 <h2>The $2,500 Minimum</h2>
 
@@ -278,7 +288,7 @@
 
 <p>We never quote a house by phone. Not because we're being difficult. Because we'd be wrong. Until we see the stucco condition, the trim, the prep needs, and what colors you actually want, any number we give you is a lie. We'd rather spend 30 minutes walking your project with you and give you a number we can stand behind for 9 years.</p>
 
-<p><strong>Want an actual number?</strong> Call (602) 888-1281 or <a href="/contact">request a free estimate</a>. We'll walk your property, measure it, and send you a written quote that breaks out every line item. No sales pitch.</p>
+<p><strong>Want an actual number?</strong> Call (602) 888-1281 or <a href="/contact/">request a free estimate</a>. We'll walk your property, measure it, and send you a written quote that breaks out every line item. No sales pitch.</p>
       </div>
     </section>
   </article>
@@ -287,7 +297,7 @@
     <div class="container">
       <h2><span style="color:var(--white)">READY TO STOP</span> <span style="color:var(--orange)">READING?</span></h2>
       <p>We'll walk your project, give you a written quote, and answer every question — in person, without a sales pitch.</p>
-      <a href="/contact" class="btn-large">Get a Free Estimate</a>
+      <a href="/contact/" class="btn-large">Get a Free Estimate</a>
       &nbsp;&nbsp;
       <a href="tel:6028881281" class="btn-large" style="background: transparent; border: 1px solid rgba(245,244,240,0.2); color: var(--white);">(602) 888-1281</a>
     </div>
@@ -301,17 +311,17 @@
         <div class="footer-logo"><a class="brand" href="/"><img src="/assets/homepage-20261021/logo-horizontal-dark.png" width="1024" height="302" alt="Eleven Coats Painting" loading="lazy"></a>
         </div>
         <p class="footer-tagline">The right people. Whatever it takes. Serving Scottsdale, Phoenix, and the greater Valley. Founded in 2019.</p>
-        <div class="footer-badge">9-Year Labor &amp; Material Warranty</div>
+        <div class="footer-badge">9-Year Exterior Warranty</div>
       </div>
       <div class="footer-col">
         <h4>Services</h4>
         <ul>
-          <li><a href="/exterior-painting">Exterior Painting</a></li>
-          <li><a href="/interior-painting">Interior Painting</a></li>
-          <li><a href="/cabinet-refinishing">Cabinet Refinishing</a></li>
+          <li><a href="/exterior-painting/">Exterior Painting</a></li>
+          <li><a href="/interior-painting/">Interior Painting</a></li>
+          <li><a href="/cabinet-refinishing/">Cabinet Refinishing</a></li>
 <li><a href="/scottsdale-cabinet-painting/">Cabinet Painting in Scottsdale</a></li>
-          <li><a href="/commercial">Commercial Painting</a></li>
-          <li><a href="/pricing">Pricing Guide</a></li>
+          <li><a href="/commercial/">Commercial Painting</a></li>
+          <li><a href="/pricing/">Pricing Guide</a></li>
         </ul>
       </div>
       <div class="footer-col">
@@ -351,8 +361,8 @@
     <div class="footer-bottom">
       <span>© 2026 Eleven Coats Painting. All rights reserved. Arizona ROC #360099.</span>
       <div class="footer-bottom-links">
-        <a href="/privacy-policy">Privacy Policy</a>
-        <a href="/sms-terms">SMS Terms</a>
+        <a href="/privacy-policy/">Privacy Policy</a>
+        <a href="/sms-terms/">SMS Terms</a>
       </div>
     </div>
   </div>

@@ -141,33 +141,40 @@ footer{background:var(--bg-footer);border-top:1px solid var(--border)}
     }
   ]
 }</script>
-<!-- Google tag (gtag.js): Google Ads AW-10855930192 + GA4 G-SL8F1V0E9D -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-SL8F1V0E9D"></script>
+<!-- Google tag (gtag.js): Google Ads AW-10855930192 + GA4 G-SL8F1V0E9D. WE-021: loads only on the production hosts; previews, localhost and other hosts load nothing and send nothing. -->
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
+  window.EC_TRACK = /^(www\.)?elevencoatspainting\.com$/.test(location.hostname);
+  if (window.EC_TRACK) {
+    var ecg = document.createElement('script'); ecg.async = true;
+    ecg.src = 'https://www.googletagmanager.com/gtag/js?id=G-SL8F1V0E9D';
+    document.head.appendChild(ecg);
+  }
   gtag('js', new Date());
   gtag('config', 'AW-10855930192');
   gtag('config', 'G-SL8F1V0E9D');
 </script>
 <style>/* WE-005: logo matches homepage (.brand from design.css) */a.brand{display:block;width:213px;flex-shrink:0}a.brand img{display:block;width:100%;height:auto}.footer-logo a.brand{width:185px}@media(max-width:900px){a.brand{width:188px}}@media(max-width:600px){a.brand,.footer-logo a.brand{width:169px}}@media(max-width:359px){a.brand{width:153px}}</style>
+<script src="/assets/js/lead-config.js?v=we013" defer></script>
+<script src="/assets/js/lead-source.js?v=we013w016" defer></script>
 </head><body>
 <header id="navbar">
 <div class="container">
 <div class="nav-inner">
 <a class="brand" href="/" aria-label="Eleven Coats Painting home"><img src="/assets/homepage-20261021/logo-horizontal-dark.png" width="1024" height="302" alt="Eleven Coats Painting"></a>
 <nav class="nav-links">
-<a href="/services">Services</a>
-<a href="/commercial">Commercial</a>
-<a href="/pricing">Pricing</a>
-<a href="/projects">Projects</a>
-<a href="/blog">Blog</a>
-<a href="/about">About</a>
-<a href="/contact">Contact</a>
+<a href="/services/">Services</a>
+<a href="/commercial/">Commercial</a>
+<a href="/pricing/">Pricing</a>
+<a href="/projects/">Projects</a>
+<a href="/blog/">Blog</a>
+<a href="/about/">About</a>
+<a href="/contact/">Contact</a>
 </nav>
 <div class="nav-right">
 <span class="nav-phone">📞 (602) 888-1281</span>
-<a href="/contact" class="btn-primary">Get a Quote</a>
+<a href="/contact/" class="btn-primary">Get a Quote</a>
 </div>
 </div>
 </div>
@@ -182,7 +189,7 @@ footer{background:var(--bg-footer);border-top:1px solid var(--border)}
 </h1>
 <p class="hero-sub">Licensed, insured, and local. We paint Surprise homes — Sun City Grand, Sun City Festival, Marley Park — with the prep and warranty the West Valley sun demands.</p>
 <div class="hero-ctas">
-<a href="/contact" class="btn-large">Get a Free Estimate</a>
+<a href="/contact/" class="btn-large">Get a Free Estimate</a>
 <a href="tel:6028881281" class="btn-ghost">(602) 888-1281</a>
 </div>
 </div>
@@ -203,7 +210,7 @@ footer{background:var(--bg-footer);border-top:1px solid var(--border)}
 <div class="section-label">Exterior Painting in Surprise</div>
 <h2>Exterior House Painting — Surprise, AZ</h2>
 <p>Surprise exterior repaints — Sun City Grand, Sun City Festival, Marley Park. HOA submittals included, and we schedule around 55+ community quiet hours. Pittsburgh Paints Permanizer.</p>
-<p>Every exterior job includes a detailed walkthrough, documented prep scope, premium Pittsburgh Paints Permanizer (or Sherwin-Williams Emerald / Dunn-Edwards on request), and our 9-year labor-and-material warranty. <a href="/exterior-painting" style="color:var(--orange);font-weight:600">See full exterior process →</a></p>
+<p>Every exterior job includes a detailed walkthrough, documented prep scope, premium Pittsburgh Paints Permanizer (or Sherwin-Williams Emerald / Dunn-Edwards on request), and our 9-year labor-and-material warranty. <a href="/exterior-painting/" style="color:var(--orange);font-weight:600">See full exterior process →</a></p>
 </div>
 </section>
 
@@ -212,7 +219,7 @@ footer{background:var(--bg-footer);border-top:1px solid var(--border)}
 <div class="section-label">Interior Painting in Surprise</div>
 <h2>Interior House Painting — Surprise, AZ</h2>
 <p>Interior repaints for Surprise homes — single rooms to whole-home. Fine with scheduled start times and minimal-disruption workflows for 55+ residents.</p>
-<p>We protect floors and furniture, mask thoroughly, cut clean lines, and deliver a consistent finish on walls, ceilings, trim, doors, and baseboards. <a href="/interior-painting" style="color:var(--orange);font-weight:600">See full interior process →</a></p>
+<p>We protect floors and furniture, mask thoroughly, cut clean lines, and deliver a consistent finish on walls, ceilings, trim, doors, and baseboards. <a href="/interior-painting/" style="color:var(--orange);font-weight:600">See full interior process →</a></p>
 </div>
 </section>
 
@@ -221,7 +228,7 @@ footer{background:var(--bg-footer);border-top:1px solid var(--border)}
 <div class="section-label">Cabinet Refinishing in Surprise</div>
 <h2>Kitchen Cabinet Refinishing — Surprise, AZ</h2>
 <p>Surprise cabinet refinishing — factory-smooth spray finish, 3–5 days. Very common request in Sun City Grand.</p>
-<p>Our cabinet process uses a bonding primer and a durable waterborne topcoat sprayed in a controlled environment for a factory-smooth finish. Full kitchen transformations typically take 3–5 days at a fraction of replacement cost. <a href="/cabinet-refinishing" style="color:var(--orange);font-weight:600">See full cabinet process →</a></p>
+<p>Our cabinet process uses a bonding primer and a durable waterborne topcoat sprayed in a controlled environment for a factory-smooth finish. Full kitchen transformations typically take 3–5 days at a fraction of replacement cost. <a href="/cabinet-refinishing/" style="color:var(--orange);font-weight:600">See full cabinet process →</a></p>
 </div>
 </section>
 
@@ -233,7 +240,7 @@ footer{background:var(--bg-footer);border-top:1px solid var(--border)}
 <div class="card"><h3>9-Year Warranty</h3><p>Every job is backed by our 9-year labor and materials warranty. If the paint fails because of us, we come back and fix it — no charge.</p></div>
 <div class="card"><h3>Licensed ROC #360099</h3><p>Fully licensed with the Arizona Registrar of Contractors. You can verify our license at roc.az.gov. Never hire an unlicensed painter in Surprise.</p></div>
 <div class="card"><h3>Pittsburgh Paints Permanizer</h3><p>Our primary exterior product is Pittsburgh Paints Permanizer — equivalent to Sherwin-Williams Emerald in performance, and in our experience better in Arizona's UV. Sherwin-Williams, Benjamin Moore, and Dunn-Edwards on request.</p></div>
-<div class="card"><h3>Free Written Estimates</h3><p>Every estimate is free, in-person, and in writing. We walk the job in Surprise, take measurements, and deliver a comprehensive quote within 24 hours.</p></div>
+<div class="card"><h3>Free Written Estimates</h3><p>Every estimate is free, in-person, and in writing. We schedule your free walkthrough in Surprise within 48 hours, take measurements, and give you a comprehensive written quote during the visit.</p></div>
 </div>
 </div>
 </section>
@@ -244,10 +251,10 @@ footer{background:var(--bg-footer);border-top:1px solid var(--border)}
 <h2>We Also Serve Neighboring Cities</h2>
 <p>Eleven Coats Painting is a Phoenix-metro painting contractor. In addition to Surprise, we serve the surrounding communities below. Same crew, same warranty, same written estimate process.</p>
 <div class="grid-2">
-<a href="/sun-city-painters" class="card" style="display:block;transition:border-color 0.2s"><h3>Sun City</h3><p>Painting services in Sun City and surrounding neighborhoods — same crew, same warranty.</p><span style="color:var(--orange);font-size:0.875rem;font-weight:600;display:inline-block;margin-top:0.75rem">View Sun City →</span></a>
-<a href="/goodyear-painters" class="card" style="display:block;transition:border-color 0.2s"><h3>Goodyear</h3><p>Painting services in Goodyear and surrounding neighborhoods — same crew, same warranty.</p><span style="color:var(--orange);font-size:0.875rem;font-weight:600;display:inline-block;margin-top:0.75rem">View Goodyear →</span></a>
-<a href="/peoria-painters" class="card" style="display:block;transition:border-color 0.2s"><h3>Peoria</h3><p>Painting services in Peoria and surrounding neighborhoods — same crew, same warranty.</p><span style="color:var(--orange);font-size:0.875rem;font-weight:600;display:inline-block;margin-top:0.75rem">View Peoria →</span></a>
-<a href="/glendale-painters" class="card" style="display:block;transition:border-color 0.2s"><h3>Glendale</h3><p>Painting services in Glendale and surrounding neighborhoods — same crew, same warranty.</p><span style="color:var(--orange);font-size:0.875rem;font-weight:600;display:inline-block;margin-top:0.75rem">View Glendale →</span></a>
+<a href="/sun-city-painters/" class="card" style="display:block;transition:border-color 0.2s"><h3>Sun City</h3><p>Painting services in Sun City and surrounding neighborhoods — same crew, same warranty.</p><span style="color:var(--orange);font-size:0.875rem;font-weight:600;display:inline-block;margin-top:0.75rem">View Sun City →</span></a>
+<a href="/goodyear-painters/" class="card" style="display:block;transition:border-color 0.2s"><h3>Goodyear</h3><p>Painting services in Goodyear and surrounding neighborhoods — same crew, same warranty.</p><span style="color:var(--orange);font-size:0.875rem;font-weight:600;display:inline-block;margin-top:0.75rem">View Goodyear →</span></a>
+<a href="/peoria-painters/" class="card" style="display:block;transition:border-color 0.2s"><h3>Peoria</h3><p>Painting services in Peoria and surrounding neighborhoods — same crew, same warranty.</p><span style="color:var(--orange);font-size:0.875rem;font-weight:600;display:inline-block;margin-top:0.75rem">View Peoria →</span></a>
+<a href="/glendale-painters/" class="card" style="display:block;transition:border-color 0.2s"><h3>Glendale</h3><p>Painting services in Glendale and surrounding neighborhoods — same crew, same warranty.</p><span style="color:var(--orange);font-size:0.875rem;font-weight:600;display:inline-block;margin-top:0.75rem">View Glendale →</span></a>
 </div>
 </div>
 </section>
@@ -256,29 +263,44 @@ footer{background:var(--bg-footer);border-top:1px solid var(--border)}
 <div class="container">
 <h2><span style="color:var(--white)">PAINTING</span> <span style="color:var(--orange)">IN SURPRISE?</span></h2>
 <p>We serve every Surprise community from Sun City Grand to Marley Park. Walkthroughs within 48 hours.</p>
-<a href="/contact" class="btn-large">Get a Free Estimate</a>
+<a href="/contact/" class="btn-large">Get a Free Estimate</a>
 &nbsp;&nbsp;
 <a href="tel:6028881281" class="btn-ghost">(602) 888-1281</a>
 </div>
 </section>
-</main><footer>
+</main><!-- WE-014 facts block (Quill wording) -->
+<style>.ec-facts{max-width:1100px;margin:2.5rem auto;padding:1.5rem 1.25rem;border:1px solid currentColor;border-color:rgba(127,127,127,.35);border-radius:12px;box-sizing:border-box}.ec-facts h2{margin:0 0 .75rem;font-size:1.35rem;line-height:1.25}.ec-facts ul{margin:0;padding-left:1.2rem;line-height:1.6}.ec-facts li{margin:.35rem 0;overflow-wrap:anywhere}.ec-facts a{color:inherit;text-decoration:underline;white-space:nowrap}@media (max-width:640px){.ec-facts{margin:1.75rem 1rem;padding:1.1rem 1rem}.ec-facts h2{font-size:1.15rem}}</style>
+<section class="ec-facts" id="at-a-glance" aria-labelledby="at-a-glance-title">
+<h2 id="at-a-glance-title">Eleven Coats Painting at a glance</h2>
+<ul>
+<li>Eleven Coats Painting is a residential painting company serving Surprise and the greater Phoenix Valley.</li>
+<li>Licensed and insured, Arizona ROC license 360099.</li>
+<li>Exterior painting carries a 9-year warranty; cabinet painting carries a 2-year warranty.</li>
+<li>Owner Jim Bailey has run painting companies since 1996 and founded Eleven Coats Painting in 2019.</li>
+<li>Walkthroughs are scheduled within 48 hours.</li>
+<li>Calls are answered 24/7 at <a href="tel:+16028881281">(602) 888-1281</a>.</li>
+<li>Cabinet process: doors sanded on site, oak grain-filled, shellac primer to block stain bleed-through, finishes from low sheen to gloss.</li>
+</ul>
+</section>
+<!-- /WE-014 -->
+<footer>
 <div class="container">
 <div class="footer-inner">
 <div>
 <div class="footer-logo"><a class="brand" href="/"><img src="/assets/homepage-20261021/logo-horizontal-dark.png" width="1024" height="302" alt="Eleven Coats Painting" loading="lazy"></a>
 </div>
 <p class="footer-tagline">The right people. Whatever it takes. Serving Scottsdale, Phoenix, and the greater Valley. Founded in 2019.</p>
-<div class="footer-badge">9-Year Labor &amp; Material Warranty</div>
+<div class="footer-badge">9-Year Exterior Warranty</div>
 </div>
 <div class="footer-col">
 <h4>Services</h4>
 <ul>
-<li><a href="/exterior-painting">Exterior Painting</a></li>
-<li><a href="/interior-painting">Interior Painting</a></li>
-<li><a href="/cabinet-refinishing">Cabinet Refinishing</a></li>
+<li><a href="/exterior-painting/">Exterior Painting</a></li>
+<li><a href="/interior-painting/">Interior Painting</a></li>
+<li><a href="/cabinet-refinishing/">Cabinet Refinishing</a></li>
 <li><a href="/scottsdale-cabinet-painting/">Cabinet Painting in Scottsdale</a></li>
-<li><a href="/commercial">Commercial Painting</a></li>
-<li><a href="/pricing">Pricing Guide</a></li>
+<li><a href="/commercial/">Commercial Painting</a></li>
+<li><a href="/pricing/">Pricing Guide</a></li>
 </ul>
 </div>
 <div class="footer-col">
@@ -318,8 +340,8 @@ footer{background:var(--bg-footer);border-top:1px solid var(--border)}
 <div class="footer-bottom">
 <span>© 2026 Eleven Coats Painting. All rights reserved. Arizona ROC #360099.</span>
 <div class="footer-bottom-links">
-<a href="/privacy-policy">Privacy Policy</a>
-<a href="/sms-terms">SMS Terms</a>
+<a href="/privacy-policy/">Privacy Policy</a>
+<a href="/sms-terms/">SMS Terms</a>
 </div>
 </div>
 </div>

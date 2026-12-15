@@ -34,17 +34,24 @@
 <link rel="stylesheet" href="/assets/homepage-20261021/refined.css?v=4">
 <link rel="stylesheet" href="/assets/homepage-20261021/brand.css?v=1">
 <link rel="stylesheet" href="/assets/homepage-20261021/city.css?v=1">
-<script src="/assets/homepage-20261021/home.js" defer></script>
-<!-- Google tag (gtag.js): Google Ads AW-10855930192 + GA4 G-SL8F1V0E9D -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-SL8F1V0E9D"></script>
+<script src="/assets/homepage-20261021/home.js?v=we011" defer></script>
+<!-- Google tag (gtag.js): Google Ads AW-10855930192 + GA4 G-SL8F1V0E9D. WE-021: loads only on the production hosts; previews, localhost and other hosts load nothing and send nothing. -->
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
+  window.EC_TRACK = /^(www\.)?elevencoatspainting\.com$/.test(location.hostname);
+  if (window.EC_TRACK) {
+    var ecg = document.createElement('script'); ecg.async = true;
+    ecg.src = 'https://www.googletagmanager.com/gtag/js?id=G-SL8F1V0E9D';
+    document.head.appendChild(ecg);
+  }
   gtag('js', new Date());
   gtag('config', 'AW-10855930192');
   gtag('config', 'G-SL8F1V0E9D');
 </script>
 <meta name="twitter:image" content="https://elevencoatspainting.com/assets/og/eleven-coats-og-1200x630.jpg"/>
+<script src="/assets/js/lead-config.js?v=we013" defer></script>
+<script src="/assets/js/lead-source.js?v=we013w016" defer></script>
 <link rel="preload" href="/assets/photos/ranch-home-exterior-after.jpg" as="image" fetchpriority="high">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Service", "serviceType": "House painting", "name": "Desert Hills House Painting", "url": "https://elevencoatspainting.com/desert-hills-painters/", "provider": {"@id": "https://elevencoatspainting.com/#business"}, "areaServed": {"@type": "Place", "name": "Desert Hills, Maricopa County, AZ"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Do you work outside Phoenix city limits?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Desert Hills is unincorporated Maricopa County, and it's part of our regular service area."}}, {"@type": "Question", "name": "Can you paint my barn, casita or workshop too?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. We include outbuildings in the same walkthrough and scope."}}, {"@type": "Question", "name": "I don't have an HOA. Can you help me choose colors?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. We'll talk through options at the walkthrough. If you do have an association, we'll handle the approval."}}, {"@type": "Question", "name": "My home is two stories on a slope. Can you reach it?", "acceptedAnswer": {"@type": "Answer", "text": "High and hard-to-reach elevations are handled with boom lift work where the site allows."}}, {"@type": "Question", "name": "Is your crew licensed?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. We're licensed and insured under ROC 360099."}}]}</script>

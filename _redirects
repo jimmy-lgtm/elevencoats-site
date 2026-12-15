@@ -1,5 +1,21 @@
 # Eleven Coats Painting — Netlify _redirects
 
+# WE-022: short referral links -> GHL booking widget (302). Slugs are generated lowercase.
+# Bare /r and /refer first; Netlify normalizes trailing slashes, so /r/ and /r match the same rule.
+/r             https://api.leadconnectorhq.com/widget/bookings/elevencoats  302
+/refer         https://api.leadconnectorhq.com/widget/bookings/elevencoats  302
+/r/:agent      https://api.leadconnectorhq.com/widget/bookings/elevencoats?link_src=realtor-referral&utm_source=realtor-referral&utm_medium=partner&ref_agent=:agent  302
+/refer/:client https://api.leadconnectorhq.com/widget/bookings/elevencoats?link_src=client-referral&utm_source=client-referral&utm_medium=referral&ref_client=:client  302
+
+# WE-023: neutral referral codes for past clients. /f/<code> carries a random code, never a name.
+# ref_client=f-<code> keeps the existing GHL client-referral workflows working (keyed on link_src).
+# The code-to-referrer registry lives outside this public repo. Any code works; no deploy per new code.
+/f              https://api.leadconnectorhq.com/widget/bookings/elevencoats  302
+/f/:code        https://api.leadconnectorhq.com/widget/bookings/elevencoats?link_src=client-referral&utm_source=client-referral&utm_medium=referral&ref_client=f-:code  302
+
+# WE-012: never serve function source as a static file
+/netlify/*  /404.html  404!
+
 # WE-007: renamed assets (neutral names)
 /assets/homepage-20261021/optimized/carolyn-after.webp  /assets/homepage-20261021/optimized/two-story-tan-stucco-home-after.webp  301!
 /assets/homepage-20261021/optimized/jonell-courtyard.webp  /assets/homepage-20261021/optimized/stucco-home-courtyard-patio.webp  301!
@@ -110,7 +126,7 @@ https://www.elevencoatspainting.com/* https://elevencoatspainting.com/:splat 301
 /gilbert           /gilbert-painters          301
 /mesa              /mesa-painters             301
 /peoria            /peoria-painters           301
-/glendale          /glendale-painters         301
+/glendale          /glendale-painters/        301
 /goodyear          /goodyear-painters         301
 /surprise          /surprise-painters         301
 /sun-city          /sun-city-painters         301

@@ -34,17 +34,24 @@
 <link rel="stylesheet" href="/assets/homepage-20261021/refined.css?v=4">
 <link rel="stylesheet" href="/assets/homepage-20261021/brand.css?v=1">
 <link rel="stylesheet" href="/assets/homepage-20261021/city.css?v=1">
-<script src="/assets/homepage-20261021/home.js" defer></script>
-<!-- Google tag (gtag.js): Google Ads AW-10855930192 + GA4 G-SL8F1V0E9D -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-SL8F1V0E9D"></script>
+<script src="/assets/homepage-20261021/home.js?v=we011" defer></script>
+<!-- Google tag (gtag.js): Google Ads AW-10855930192 + GA4 G-SL8F1V0E9D. WE-021: loads only on the production hosts; previews, localhost and other hosts load nothing and send nothing. -->
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
+  window.EC_TRACK = /^(www\.)?elevencoatspainting\.com$/.test(location.hostname);
+  if (window.EC_TRACK) {
+    var ecg = document.createElement('script'); ecg.async = true;
+    ecg.src = 'https://www.googletagmanager.com/gtag/js?id=G-SL8F1V0E9D';
+    document.head.appendChild(ecg);
+  }
   gtag('js', new Date());
   gtag('config', 'AW-10855930192');
   gtag('config', 'G-SL8F1V0E9D');
 </script>
 <meta name="twitter:image" content="https://elevencoatspainting.com/assets/og/eleven-coats-og-1200x630.jpg"/>
+<script src="/assets/js/lead-config.js?v=we013" defer></script>
+<script src="/assets/js/lead-source.js?v=we013w016" defer></script>
 <link rel="preload" href="/assets/homepage-20261021/optimized/stucco-home-front.webp" as="image" fetchpriority="high">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Service", "serviceType": "House painting", "name": "Carefree House Painting", "url": "https://elevencoatspainting.com/carefree-painters/", "provider": {"@id": "https://elevencoatspainting.com/#business"}, "areaServed": {"@type": "City", "name": "Carefree", "containedInPlace": {"@type": "State", "name": "Arizona"}}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Do you work in The Boulders and Desert Forest?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Both are part of our Carefree service area, along with Black Mountain Foothills and the neighborhoods around the Town Center."}}, {"@type": "Question", "name": "Will you protect boulders, cactus and native plants?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Protecting landscape and hardscape is part of every exterior scope we write."}}, {"@type": "Question", "name": "Can you paint while I'm away for the season?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. We regularly work with absentee owners and property managers."}}, {"@type": "Question", "name": "Do you handle design review or HOA approvals?", "acceptedAnswer": {"@type": "Answer", "text": "Where your neighborhood requires one, we prepare and submit the color approval for you."}}, {"@type": "Question", "name": "How quickly can you come out?", "acceptedAnswer": {"@type": "Answer", "text": "Walkthroughs are scheduled within 48 hours, and our phones are answered 24/7."}}]}</script>

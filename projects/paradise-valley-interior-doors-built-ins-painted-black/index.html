@@ -158,11 +158,16 @@ footer{background:var(--bg-footer);border-top:1px solid var(--border)}
     }
   ]
 }</script>
-<!-- Google tag (gtag.js): Google Ads AW-10855930192 + GA4 G-SL8F1V0E9D -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-SL8F1V0E9D"></script>
+<!-- Google tag (gtag.js): Google Ads AW-10855930192 + GA4 G-SL8F1V0E9D. WE-021: loads only on the production hosts; previews, localhost and other hosts load nothing and send nothing. -->
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
+  window.EC_TRACK = /^(www\.)?elevencoatspainting\.com$/.test(location.hostname);
+  if (window.EC_TRACK) {
+    var ecg = document.createElement('script'); ecg.async = true;
+    ecg.src = 'https://www.googletagmanager.com/gtag/js?id=G-SL8F1V0E9D';
+    document.head.appendChild(ecg);
+  }
   gtag('js', new Date());
   gtag('config', 'AW-10855930192');
   gtag('config', 'G-SL8F1V0E9D');
@@ -170,23 +175,25 @@ footer{background:var(--bg-footer);border-top:1px solid var(--border)}
 <style>/* WE-005: logo matches homepage (.brand from design.css) */a.brand{display:block;width:213px;flex-shrink:0}a.brand img{display:block;width:100%;height:auto}.footer-logo a.brand{width:185px}@media(max-width:900px){a.brand{width:188px}}@media(max-width:600px){a.brand,.footer-logo a.brand{width:169px}}@media(max-width:359px){a.brand{width:153px}}</style>
 <meta property="og:image" content="https://elevencoatspainting.com/assets/projects/case3-161.webp"/>
 <meta name="twitter:image" content="https://elevencoatspainting.com/assets/projects/case3-161.webp"/>
+<script src="/assets/js/lead-config.js?v=we013" defer></script>
+<script src="/assets/js/lead-source.js?v=we013w016" defer></script>
 </head><body>
 <header id="navbar">
 <div class="container">
 <div class="nav-inner">
 <a class="brand" href="/" aria-label="Eleven Coats Painting home"><img src="/assets/homepage-20261021/logo-horizontal-dark.png" width="1024" height="302" alt="Eleven Coats Painting"></a>
 <nav class="nav-links">
-<a href="/services" class="active">Services</a>
-<a href="/commercial">Commercial</a>
-<a href="/pricing">Pricing</a>
-<a href="/projects">Projects</a>
-<a href="/blog">Blog</a>
-<a href="/about">About</a>
-<a href="/contact">Contact</a>
+<a href="/services/" class="active">Services</a>
+<a href="/commercial/">Commercial</a>
+<a href="/pricing/">Pricing</a>
+<a href="/projects/">Projects</a>
+<a href="/blog/">Blog</a>
+<a href="/about/">About</a>
+<a href="/contact/">Contact</a>
 </nav>
 <div class="nav-right">
 <span class="nav-phone">📞 (602) 888-1281</span>
-<a href="/contact" class="btn-primary">Get a Quote</a>
+<a href="/contact/" class="btn-primary">Get a Quote</a>
 </div>
 </div>
 </div>
@@ -210,7 +217,7 @@ footer{background:var(--bg-footer);border-top:1px solid var(--border)}
 <h2>The result</h2>
 <p>The black built-ins turn the office into a dramatic, library-style room against the light oak floor. The black doors give the hallways a crisp, high-contrast look against the white walls.</p>
 <p><em>Licensed and insured.</em></p><h2>Photos</h2><div class="gallery"><figure><img src="/assets/projects/case3-006.webp" alt="Large L-shaped home office of stained-wood built-in bookcases and desk cabinetry under a coffered ceiling" loading="lazy"/><figcaption>Before</figcaption></figure><figure><img src="/assets/projects/case3-067.webp" alt="Stained-wood two-panel interior door with surrounding walls masked in plastic for painting" loading="lazy"/><figcaption>Before</figcaption></figure><figure><img src="/assets/projects/case3-123.webp" alt="The same office built-ins painted black: bookcases, desk, and file drawers along a light oak floor" loading="lazy"/><figcaption>After</figcaption></figure><figure><img src="/assets/projects/case3-124.webp" alt="Corner view of black-painted built-in cabinets and bookshelves with raised-panel upper doors" loading="lazy"/><figcaption>After</figcaption></figure><figure><img src="/assets/projects/case3-152.webp" alt="Laundry room with raised-panel upper and lower cabinets painted black above a white countertop" loading="lazy"/><figcaption>After</figcaption></figure><figure><img src="/assets/projects/case3-161.webp" alt="Two-panel interior door painted black, set in a white wall with a light wood floor" loading="lazy"/><figcaption>After</figcaption></figure></div><p>More work nearby: <a href="/paradise-valley-painters/">Paradise Valley painters</a> · <a href="/scottsdale-cabinet-painting/">Cabinet painting in Scottsdale</a> · <a href="/projects/">All projects</a></p>
-<div class="quote-cta"><p><strong>Want a written quote for your project?</strong> Free in-home estimate, exact written quote within 24 hours.</p><a href="/contact/" class="btn-large">Get a Free Quote</a> &nbsp; <a href="tel:6028881281" class="btn-ghost">(602) 888-1281</a></div>
+<div class="quote-cta"><p><strong>Want a written quote for your project?</strong> Free in-home estimate within 48 hours, exact written quote during the visit.</p><a href="/contact/" class="btn-large">Get a Free Quote</a> &nbsp; <a href="tel:6028881281" class="btn-ghost">(602) 888-1281</a></div>
 </article></main><footer>
 <div class="container">
 <div class="footer-inner">
@@ -218,17 +225,17 @@ footer{background:var(--bg-footer);border-top:1px solid var(--border)}
 <div class="footer-logo"><a class="brand" href="/"><img src="/assets/homepage-20261021/logo-horizontal-dark.png" width="1024" height="302" alt="Eleven Coats Painting" loading="lazy"></a>
 </div>
 <p class="footer-tagline">The right people. Whatever it takes. Serving Scottsdale, Phoenix, and the greater Valley. Founded in 2019.</p>
-<div class="footer-badge">9-Year Labor &amp; Material Warranty</div>
+<div class="footer-badge">9-Year Exterior Warranty</div>
 </div>
 <div class="footer-col">
 <h4>Services</h4>
 <ul>
-<li><a href="/exterior-painting">Exterior Painting</a></li>
-<li><a href="/interior-painting">Interior Painting</a></li>
-<li><a href="/cabinet-refinishing">Cabinet Refinishing</a></li>
+<li><a href="/exterior-painting/">Exterior Painting</a></li>
+<li><a href="/interior-painting/">Interior Painting</a></li>
+<li><a href="/cabinet-refinishing/">Cabinet Refinishing</a></li>
 <li><a href="/scottsdale-cabinet-painting/">Cabinet Painting in Scottsdale</a></li>
-<li><a href="/commercial">Commercial Painting</a></li>
-<li><a href="/pricing">Pricing Guide</a></li>
+<li><a href="/commercial/">Commercial Painting</a></li>
+<li><a href="/pricing/">Pricing Guide</a></li>
 </ul>
 </div>
 <div class="footer-col">
@@ -268,8 +275,8 @@ footer{background:var(--bg-footer);border-top:1px solid var(--border)}
 <div class="footer-bottom">
 <span>© 2026 Eleven Coats Painting. All rights reserved. Arizona ROC #360099.</span>
 <div class="footer-bottom-links">
-<a href="/privacy-policy">Privacy Policy</a>
-<a href="/sms-terms">SMS Terms</a>
+<a href="/privacy-policy/">Privacy Policy</a>
+<a href="/sms-terms/">SMS Terms</a>
 </div>
 </div>
 </div>

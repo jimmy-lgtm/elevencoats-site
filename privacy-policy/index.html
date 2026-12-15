@@ -87,11 +87,16 @@ footer{background:var(--bg-footer);border-top:1px solid var(--border)}
 @media(max-width:768px){.footer-inner{grid-template-columns:1fr 1fr}}
 @media(max-width:480px){.footer-inner{grid-template-columns:1fr}}
 </style>
-<!-- Google tag (gtag.js): Google Ads AW-10855930192 + GA4 G-SL8F1V0E9D -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-SL8F1V0E9D"></script>
+<!-- Google tag (gtag.js): Google Ads AW-10855930192 + GA4 G-SL8F1V0E9D. WE-021: loads only on the production hosts; previews, localhost and other hosts load nothing and send nothing. -->
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
+  window.EC_TRACK = /^(www\.)?elevencoatspainting\.com$/.test(location.hostname);
+  if (window.EC_TRACK) {
+    var ecg = document.createElement('script'); ecg.async = true;
+    ecg.src = 'https://www.googletagmanager.com/gtag/js?id=G-SL8F1V0E9D';
+    document.head.appendChild(ecg);
+  }
   gtag('js', new Date());
   gtag('config', 'AW-10855930192');
   gtag('config', 'G-SL8F1V0E9D');
@@ -103,23 +108,25 @@ footer{background:var(--bg-footer);border-top:1px solid var(--border)}
 <meta property="og:image:alt" content="Eleven Coats Painting: freshly painted white stucco home in the Phoenix Valley"/>
 <meta name="twitter:card" content="summary_large_image"/>
 <meta name="twitter:image" content="https://elevencoatspainting.com/assets/og/eleven-coats-og-1200x630.jpg"/>
+<script src="/assets/js/lead-config.js?v=we013" defer></script>
+<script src="/assets/js/lead-source.js?v=we013w016" defer></script>
 </head><body>
 <header id="navbar">
 <div class="container">
 <div class="nav-inner">
 <a class="brand" href="/" aria-label="Eleven Coats Painting home"><img src="/assets/homepage-20261021/logo-horizontal-dark.png" width="1024" height="302" alt="Eleven Coats Painting"></a>
 <nav class="nav-links">
-<a href="/services">Services</a>
-<a href="/commercial">Commercial</a>
-<a href="/pricing">Pricing</a>
-<a href="/projects">Projects</a>
-<a href="/blog">Blog</a>
-<a href="/about">About</a>
-<a href="/contact">Contact</a>
+<a href="/services/">Services</a>
+<a href="/commercial/">Commercial</a>
+<a href="/pricing/">Pricing</a>
+<a href="/projects/">Projects</a>
+<a href="/blog/">Blog</a>
+<a href="/about/">About</a>
+<a href="/contact/">Contact</a>
 </nav>
 <div class="nav-right">
 <span class="nav-phone">📞 (602) 888-1281</span>
-<a href="/contact" class="btn-primary">Get a Quote</a>
+<a href="/contact/" class="btn-primary">Get a Quote</a>
 </div>
 </div>
 </div>
@@ -151,17 +158,17 @@ footer{background:var(--bg-footer);border-top:1px solid var(--border)}
 <div class="footer-logo"><a class="brand" href="/"><img src="/assets/homepage-20261021/logo-horizontal-dark.png" width="1024" height="302" alt="Eleven Coats Painting" loading="lazy"></a>
 </div>
 <p class="footer-tagline">The right people. Whatever it takes. Serving Scottsdale, Phoenix, and the greater Valley. Founded in 2019.</p>
-<div class="footer-badge">9-Year Labor &amp; Material Warranty</div>
+<div class="footer-badge">9-Year Exterior Warranty</div>
 </div>
 <div class="footer-col">
 <h4>Services</h4>
 <ul>
-<li><a href="/exterior-painting">Exterior Painting</a></li>
-<li><a href="/interior-painting">Interior Painting</a></li>
-<li><a href="/cabinet-refinishing">Cabinet Refinishing</a></li>
+<li><a href="/exterior-painting/">Exterior Painting</a></li>
+<li><a href="/interior-painting/">Interior Painting</a></li>
+<li><a href="/cabinet-refinishing/">Cabinet Refinishing</a></li>
 <li><a href="/scottsdale-cabinet-painting/">Cabinet Painting in Scottsdale</a></li>
-<li><a href="/commercial">Commercial Painting</a></li>
-<li><a href="/pricing">Pricing Guide</a></li>
+<li><a href="/commercial/">Commercial Painting</a></li>
+<li><a href="/pricing/">Pricing Guide</a></li>
 </ul>
 </div>
 <div class="footer-col">
@@ -201,8 +208,8 @@ footer{background:var(--bg-footer);border-top:1px solid var(--border)}
 <div class="footer-bottom">
 <span>© 2026 Eleven Coats Painting. All rights reserved. Arizona ROC #360099.</span>
 <div class="footer-bottom-links">
-<a href="/privacy-policy">Privacy Policy</a>
-<a href="/sms-terms">SMS Terms</a>
+<a href="/privacy-policy/">Privacy Policy</a>
+<a href="/sms-terms/">SMS Terms</a>
 </div>
 </div>
 </div>
